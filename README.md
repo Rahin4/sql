@@ -56,7 +56,6 @@ This structure follows proper relational database design principles.
 
 Clone the repository
 
-git clone https://github.com/yourusername/student-management-system.git
 
 
 Install dependencies
